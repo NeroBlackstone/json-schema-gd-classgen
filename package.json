@@ -1,0 +1,13 @@
+{
+  "name": "json-schema-gd-classgen",
+  "module": "index.ts",
+  "devDependencies": {
+    "@biomejs/biome": "2.4.16",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^6.0.3"
+  },
+  "private": true,
+  "type": "module"
+}

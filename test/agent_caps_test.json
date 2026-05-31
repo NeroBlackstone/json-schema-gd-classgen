@@ -1,0 +1,47 @@
+{
+	"title": "ParentClass",
+	"type": "object",
+	"properties": {
+		"_meta": {
+			"type": "object",
+			"default": {}
+		},
+		"childWithDefaults": {
+			"$ref": "#/$defs/ChildWithDefaults"
+		},
+		"childWithoutDefaults": {
+			"$ref": "#/$defs/ChildWithoutDefaults"
+		},
+		"simpleParam": {
+			"type": "string"
+		}
+	},
+	"$defs": {
+		"ChildWithDefaults": {
+			"type": "object",
+			"properties": {
+				"_meta": {
+					"type": "object",
+					"default": {}
+				},
+				"value": {
+					"type": "string",
+					"default": "default"
+				}
+			}
+		},
+		"ChildWithoutDefaults": {
+			"type": "object",
+			"properties": {
+				"_meta": {
+					"type": "object",
+					"default": {}
+				},
+				"requiredField": {
+					"type": "string"
+				}
+			},
+			"required": ["requiredField"]
+		}
+	}
+}
